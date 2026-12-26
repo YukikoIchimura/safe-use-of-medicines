@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>薬と健康｜市販薬の安全な使い方</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Yu Gothic", "Meiryo", sans-serif;
+  color: #25475d;
+  background: #eaf7fa;
+}
+
+.screen {
+  width: 100vw;
+  height: 100vh;
+  min-height: 450px;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 15% 15%, #fff 0 20%, transparent 60%),
+    linear-gradient(135deg, #e2f7ff, #fff 60%, #f0f9e8);
+}
+
+header {
+  position: absolute;
+  top: 3%;
+  left: 4%;
+  right: 4%;
+  display: flex;
+  justify-content: space-between;
+  color: #347f9d;
+  font-size: clamp(14px, 1.5vw, 25px);
+  font-weight: bold;
+}
+
+.counter {
+  background: #37aee0;
+  color: white;
+  border-radius: 30px;
+  padding: 8px 18px;
+}
+
+.slide {
+  display: none;
+  position: absolute;
+  inset: 12% 5% 17%;
+  padding: 3%;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: rgba(255, 255, 255, 0.6);
+  background-blend-mode: lighten;
+}
+
+.slide.active {
+  display: flex;
+  animation: appear 1s ease both;
+}
+
+.slide1 {
+  background-image: url("images/sky1.png");
+}
+
+.slide2 {
+  background-image: url("images/sky2.png");
+}
+
+.slide3 {
+  background-image: url("images/sky3.png");
+}
+
+.slide4 {
+  background-image: url("images/sky4.png");
+}
+
+.slide5 {
+  background-image: url("images/sky5.png");
+}
+
+.slide6 {
+  background-image: url("images/sky6.png");
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.illustration {
+  font-size: clamp(65px, 10vw, 140px);
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-size: clamp(34px, 5vw, 76px);
+  color: #168dc6;
+  margin: 10px 0 20px;
+  line-height: 1.3;
+}
+
+h2 {
+  font-size: clamp(30px, 4vw, 62px);
+  color: #168dc6;
+  margin: 0 0 25px;
+  line-height: 1.3;
+}
+
+p, li {
+  font-size: clamp(20px, 2.2vw, 35px);
+  line-height: 1.65;
+}
+
+ul {
+  text-align: left;
+  padding-left: 1.2em;
+  margin: 0 auto;
+  max-width: 1050px;
+}
+
+.lead {
+  font-weight: bold;
+  color: #427187;
+}
+
+.message {
+  margin-top: 25px;
+  padding: 15px 25px;
+  border-radius: 24px;
+  background: #fff4d3;
+  font-weight: bold;
+}
+
+.controls {
+  position: absolute;
+  bottom: 4%;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+}
+
+button {
+  border: 0;
+  border-radius: 30px;
+  padding: 12px 22px;
+  background: #168fc5;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 3px solid #edb84d;
+  outline-offset: 3px;
+}
+
+#pause {
+  background: #e0f0f6;
+  color: #24556d;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slide.active { animation: none; }
+}
+</style>
+</head>
+
+<body>
+<main class="screen">
+
+<header>
+  <span>健康セミナー｜薬と健康</span>
+  <span class="counter" id="counter">1 / 6</span>
+</header>
+
+<section class="slide active slide1">
+  <div class="illustration">👨‍👩‍👧‍👦</div>
+  <h1>市販薬を安全に使うために</h1>
+  <p class="lead">薬の正しい使い方を知っていますか？</p>
+  <p>自分と家族の健康を守るために、<br>大切なポイントを確認しましょう。</p>
+  <div class="message">正しく使って、安心できる毎日へ。</div>
+</section>
+
+<section class="slide slide2">
+  <div class="illustration">💊 🥛</div>
+  <h2>① 用法・用量を守りましょう</h2>
+  <ul>
+    <li>説明書に書かれた量と回数を守る</li>
+    <li>決められた服用間隔を守る</li>
+    <li>多く飲んでも、効果が高まるとは限らない</li>
+  </ul>
+  <p class="message">「早く治したい」と思っても、量を増やさない。</p>
+</section>
+
+<section class="slide slide3">
+  <div class="illustration">💊 ⚠️</div>
+  <h2>② 飲み合わせに注意</h2>
+  <ul>
+    <li>ほかの薬と一緒に使う前に確認する</li>
+    <li>サプリメントや健康食品も伝える</li>
+    <li>同じ成分が重複していないか確認する</li>
+    <li>お酒との併用にも注意する</li>
+  </ul>
+  <p class="message">使用中の薬を薬剤師に伝えましょう。</p>
+</section>
+
+<section class="slide slide4">
+  <div class="illustration">🕒 💧</div>
+  <h2>③ 飲むタイミングを確認</h2>
+  <ul>
+    <li>食前・食後・食間などの指示を確認する</li>
+    <li>水やぬるま湯など、説明書の指示に従う</li>
+    <li>飲み忘れても、自己判断で2回分をまとめて飲まない</li>
+  </ul>
+  <p class="message">迷ったら、薬ごとの説明書を確認しましょう。</p>
+</section>
+
+<section class="slide slide5">
+  <div class="illustration">🔒 🏠</div>
+  <h2>④ 薬を安全に保管する</h2>
+  <ul>
+    <li>高温・直射日光・湿気を避ける</li>
+    <li>子どもやペットの手が届かない場所に置く</li>
+    <li>元の容器と説明書を一緒に保管する</li>
+    <li>使用期限と保管方法を確認する</li>
+  </ul>
+  <p class="message">誤飲を防ぐため、出しっぱなしにしない。</p>
+</section>
+
+<section class="slide slide6">
+  <div class="illustration">👩‍⚕️ 💬</div>
+  <h2>⑤ 迷ったら相談しましょう</h2>
+  <ul>
+    <li>副作用が心配なとき</li>
+    <li>ほかの薬を使っている、持病があるとき</li>
+    <li>症状が改善しない、または悪化するとき</li>
+    <li>妊娠中・授乳中など、使用に不安があるとき</li>
+  </ul>
+  <p class="message">薬剤師や医師に相談しましょう。</p>
+  <p>息苦しさや顔・のどの腫れなど重い症状がある場合は、直ちに救急医療を利用してください。</p>
+</section>
+
+<nav class="controls" aria-label="スライド操作">
+  <button id="prev" type="button">◀ 前へ</button>
+  <button id="pause" type="button">一時停止</button>
+  <button id="next" type="button">次へ ▶</button>
+</nav>
+
+</main>
+
+<script>
+const slides = [...document.querySelectorAll(".slide")];
+const counter = document.getElementById("counter");
+const pauseButton = document.getElementById("pause");
+
+let index = 0;
+let playing = true;
+let timer;
+const duration = 18000;
+
+function showSlide(nextIndex) {
+  index = (nextIndex + slides.length) % slides.length;
+
+  slides.forEach((slide, i) => {
+    slide.classList.toggle("active", i === index);
+  });
+
+  counter.textContent = `${index + 1} / ${slides.length}`;
+  schedule();
+}
+
+function schedule() {
+  clearTimeout(timer);
+  if (playing) {
+    timer = setTimeout(() => showSlide(index + 1), duration);
+  }
+}
+
+document.getElementById("prev").addEventListener("click", () => {
+  showSlide(index - 1);
+});
+
+document.getElementById("next").addEventListener("click", () => {
+  showSlide(index + 1);
+});
+
+pauseButton.addEventListener("click", () => {
+  playing = !playing;
+  pauseButton.textContent = playing ? "一時停止" : "自動再生";
+  schedule();
+});
+
+document.addEventListener("keydown", event => {
+  if (event.key === "ArrowRight") showSlide(index + 1);
+  if (event.key === "ArrowLeft") showSlide(index - 1);
+  if (event.key === " " && event.target.tagName !== "BUTTON") {
+    event.preventDefault();
+    pauseButton.click();
+  }
+});
+
+schedule();
+</script>
+</body>
+</html>
